@@ -1,13 +1,13 @@
-name: Ubuntu SSH Server
+name: Ubuntu Canvas Terminal (sshx)
 
 on:
   workflow_dispatch:
 
 jobs:
-  ssh-session:
+  sshx-session:
     runs-on: ubuntu-24.04
     timeout-minutes: 360
 
     steps:
-      - name: Start SSH Session
-        uses: lhotari/action-upterm@v1
+      - name: Start sshx.io Session
+        run: curl -sSf https://sshx.io | sh -s run
