@@ -10,4 +10,4 @@ jobs:
 
     steps:
       - name: Start SSH Session
-        uses: owenthereal/upterm@v1
+        uses: lhotari/action-upterm@v1
