@@ -5,9 +5,9 @@ on:
 
 jobs:
   ssh-session:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 360
 
     steps:
-      - name: Start Ubuntu SSH Session
-        uses: mxschmitt/action-tmate@v3
+      - name: Start SSH Session
+        uses: owenthereal/upterm@v1
