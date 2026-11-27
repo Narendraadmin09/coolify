@@ -10,4 +10,6 @@ jobs:
 
     steps:
       - name: Start sshx.io Session
-        run: curl -sSf https://sshx.io | sh -s run
+        run: |
+          DOMAIN="sshx.io"
+          curl -sSf "https://${DOMAIN}/get" | sh -s run
